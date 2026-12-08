@@ -54,3 +54,90 @@ body {
     max-width: 786px;
   }
 }
+
+
+/* 5) Components - Header & Footer */
+.header-site {
+background-color: var(--color-surface);
+
+border-bottom: 1px solid var(--color-border);→ خط رمادي رفيع أسفل الهيدر (حدود المكونات).
+ }
+
+
+ .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 88px;
+    }
+
+    .logo {
+display: flex;
+align-items: center;
+justify-content: center;
+background-color: var(--color-primary);
+color: white;
+font-weight: bold;
+width: 40px;
+height: 40px; 
+border-radius: 8px;
+text-decoration: none;
+    }
+
+    .nav-site ul {
+        display: flex;
+        gap: 16px;
+        list-style: none;
+    }
+
+    .nav-site a {
+text-decoration: none;
+ color: var(--color-dark);
+font-weight: 400;
+ padding: 8px 12px;
+ border-radius: var(--radius-sm);
+    }
+
+    .nav-site a[aria-current="page"] {
+        background-color: var(--color-bg-light);
+        color: var(--color-primary);
+        font-weight: 700;
+    }
+
+    .footer-site {
+background-color: var(--color-dark);
+color: white;
+text-align: center;
+padding-block: 24px;
+padding-bottom: 96px;
+    }
+
+    /* Help Link */
+    .help-link {
+        position: fixed;
+        bottom: 20px;
+        inset-inline-end: 20px;
+        width: 40px;
+        height: 40px;
+ background-color: var(--color-accent);
+ color: white;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ text-decoration: none;
+ font-weight: bold;
+font-size: 20px;
+}
+
+/* Responsive Header for Mobile */
+@media (max-width: 639px) {
+    .header-inner {
+        flex-direction: column;
+        padding-block: 16px; 
+    }
+    .nav-site ul {
+ flex-wrap: wrap;
+ justify-content: center;
+    }
+}
