@@ -1,0 +1,42 @@
+
+
+
+
+
+
+:root {
+/* 1) Tokens - Colors from Page 3 */
+--color-primary: #0F766E;
+--color-primary-hover: #115E59;
+--color-dark: #172B44;
+--color-text-muted: #526477;
+--color-accent: #F59E0B;
+--color-border: #D7E0EA;    
+--color-bg-light: #E1F3EF;
+--color-bg-page: #F5F7FB;
+--color-surface: #FFFFFF;
+
+/* 1) Tokens - Typography & Spacing */
+--font-main: Tahoma, Arial, sans-serif;
+--container-width: 1120px;
+--radius-sm: 10px;
+--radius-md: 16px;
+--radius-lg: 24px;
+}
+
+/* 2) Reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 3) Base */
+body {
+font-family: var(--font-main);
+font-size: 16px;
+line-height: 1.7;
+color: var(--color-dark);
+background-color: var(--color-bg-page);
+
+}
