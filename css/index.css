@@ -11,3 +11,17 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  text-align: center;
+}
+.skill-item {
+  background: var(--color-bg-light);
+  padding: 24px;
+  border-radius: var(--radius-md);
+  font-weight: bold;
+  color: var(--color-primary);
+}
