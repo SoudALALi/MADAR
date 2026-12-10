@@ -1,22 +1,147 @@
-<main class="section">
-  <div class="container">
-    <div class="heading-section">
-      <h1>جميع الدورات</h1>
-      <p>اختر المسار الذي يناسبك.</p>
-    </div>
-    <div class="section-nav">
-      <a href="#foundations">أساس قوي</a>
-      <a href="#practice">من المعرفة إلى التطبيق</a>
-    </div>
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الدورات | مدار</title>
+    <link rel="stylesheet" href="css.shared/css.shared.css" />
+    <link rel="stylesheet" href="css/courses.css" />
+  </head>
+  <body>
+    <!-- Header (You will copy this from index.html in a later task) -->
+    <header class="header-site">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">مدار</a>
+        <nav class="nav-site" aria-label="التنقل الرئيسي">
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="courses.html" aria-current="page">الدورات</a></li>
+            <li><a href="course.html">تفاصيل الدورة</a></li>
+            <li><a href="schedule.html">البرنامج</a></li>
+            <li><a href="contact.html">التواصل</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-    <section id="foundations" class="mt-48">
-      <h2>أساس قوي</h2>
-      <!-- Cards will go here -->
-    </section>
+    <!-- Main Content -->
+    <main class="section">
+      <div class="container">
+        <div class="heading-section">
+          <h1>جميع الدورات</h1>
+          <p>اختر المسار الذي يناسبك.</p>
+        </div>
 
-    <section id="practice" class="mt-48">
-      <h2>من المعرفة إلى التطبيق</h2>
-      <!-- Cards will go here -->
-    </section>
-  </div>
-</main>
+        <div
+          class="section-nav"
+          style="margin-bottom: 32px; display: flex; gap: 16px"
+        >
+          <a href="#foundations" class="btn secondary-btn">أساس قوي</a>
+          <a href="#practice" class="btn secondary-btn"
+            >من المعرفة إلى التطبيق</a
+          >
+        </div>
+
+        <!-- Section 1: Foundations -->
+        <section id="foundations" class="mt-48">
+          <h2 class="heading-section" style="text-align: right">أساس قوي</h2>
+          <div class="courses-grid">
+            <!-- Card 1: WEB -->
+            <div class="card">
+              <span class="badge">WEB</span>
+              <h3>أساسيات تطوير الويب</h3>
+              <p class="muted-text">
+                تعلم بناء صفحات الويب باستخدام HTML و CSS من الصفر.
+              </p>
+              <p class="muted-text">المدة: 4 أسابيع | 12 درساً</p>
+              <a href="course.html" class="btn primary-btn mt-auto">التفاصيل</a>
+            </div>
+
+            <!-- Card 2: CSS -->
+            <div class="card">
+              <span class="badge">CSS</span>
+              <h3>تنسيق واجهات واضحة</h3>
+              <p class="muted-text">
+                احترف تنسيق الصفحات وتصميم واجهات مستخدم جذابة.
+              </p>
+              <p class="muted-text">المدة: 3 أسابيع | 10 دروس</p>
+              <a href="contact.html" class="btn secondary-btn mt-auto"
+                >اسأل عن المسار</a
+              >
+            </div>
+
+            <!-- Card 3: GRID -->
+            <div class="card">
+              <span class="badge">GRID</span>
+              <h3>تخطيطات مرنة للشاشات</h3>
+              <p class="muted-text">
+                تعلم بناء شبكات مرنة ومتوافقة مع جميع أحجام الشاشات.
+              </p>
+              <p class="muted-text">المدة: أسبوعان | 8 دروس</p>
+              <a href="contact.html" class="btn secondary-btn mt-auto"
+                >اسأل عن المسار</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Practice -->
+        <section id="practice" class="mt-48">
+          <h2 class="heading-section" style="text-align: right">
+            من المعرفة إلى التطبيق
+          </h2>
+          <div class="courses-grid">
+            <!-- Card 4: GIT -->
+            <div class="card">
+              <span class="badge">GIT</span>
+              <h3>إدارة الإصدارات</h3>
+              <p class="muted-text">
+                تعلم كيفية استخدام Git و GitHub لحفظ وتتبع تطور مشاريعك.
+              </p>
+              <p class="muted-text">المدة: أسبوعان | 6 دروس</p>
+              <a href="contact.html" class="btn secondary-btn mt-auto"
+                >اسأل عن المسار</a
+              >
+            </div>
+
+            <!-- Card 5: UI -->
+            <div class="card">
+              <span class="badge">UI</span>
+              <h3>تصميم واجهات المستخدم</h3>
+              <p class="muted-text">
+                مبادئ تصميم الـ UI/UX وكيفية تحسين تجربة المستخدم.
+              </p>
+              <p class="muted-text">المدة: 4 أسابيع | 12 درساً</p>
+              <a href="contact.html" class="btn secondary-btn mt-auto"
+                >اسأل عن المسار</a
+              >
+            </div>
+
+            <!-- Card 6: BUILD -->
+            <div class="card">
+              <span class="badge">BUILD</span>
+              <h3>بناء المشاريع</h3>
+              <p class="muted-text">
+                تطبيق عملي لبناء موقع كامل من الصفر حتى النشر.
+              </p>
+              <p class="muted-text">المدة: 5 أسابيع | 15 درساً</p>
+              <a href="contact.html" class="btn secondary-btn mt-auto"
+                >اسأل عن المسار</a
+              >
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Help Link -->
+    <a href="contact.html" class="help-link" aria-label="طلب المساعدة">?</a>
+
+    <!-- Footer (You will copy this from index.html in a later task) -->
+    <footer class="footer-site">
+      <div class="container">
+        <p>&copy; 2024 أكاديمية مدار - جميع الحقوق محفوظة.</p>
+      </div>
+    </footer>
+  </body>
+</html>
