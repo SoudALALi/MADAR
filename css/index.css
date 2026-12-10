@@ -1,1 +1,8 @@
 /* index.css — homepage-specific overrides. Loaded AFTER css.shared.css */
+.promo-card {
+  background-color: var(--color-dark);
+  color: white;
+  padding: 48px 32px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
