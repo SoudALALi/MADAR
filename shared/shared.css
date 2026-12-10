@@ -253,3 +253,12 @@ h4 {
   font-size: 13px;
   letter-spacing: 1.3px;
 }
+
+/* 9) Media Queries Scaffold */
+@media (max-width: 1023px) {
+  /* Tablet specific styles will go here */
+}
+
+@media (max-width: 639px) {
+  /* Mobile specific styles will go here */
+}
