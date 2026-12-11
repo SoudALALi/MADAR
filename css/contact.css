@@ -1,2 +1,137 @@
- /* contact.css — contact page-specific overrides. Loaded AFTER css.shared.css */
+/* Contact Page (matches state-frame-top.png & state-notice-stacking.png) */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
 
+.contact-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+}
+
+.contact-icon {
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: 0.65rem;
+  background: var(--color-mint);
+  color: var(--color-primary);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  margin-bottom: 0.9rem;
+}
+
+.contact-card h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+}
+
+.contact-card p {
+  margin: 0 0 0.85rem;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.contact-value {
+  display: inline-block;
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+  margin-top: 1.4rem;
+}
+
+.faq-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+}
+
+.faq-card h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.02rem;
+}
+
+.faq-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+/* Overlapping Notification Stacking (state-notice-stacking.png) */
+.notice-stack {
+  position: relative;
+  max-width: 440px;
+  margin-top: 2.25rem;
+  padding-top: 1.25rem;
+  padding-inline-start: 1.25rem;
+}
+
+.notice-back {
+  background: var(--color-mint);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 5.5rem 1.25rem 1.1rem;
+}
+
+.notice-back strong {
+  display: block;
+  font-size: 0.92rem;
+}
+
+.notice-back span {
+  font-size: 0.84rem;
+  color: var(--color-muted);
+}
+
+.notice-front {
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  inset-inline-end: 1.25rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.notice-badge {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.22rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.45rem;
+}
+
+.notice-front h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.notice-front p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--color-muted);
+}
+
+@media (min-width: 640px) {
+  .contact-grid,
+  .faq-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

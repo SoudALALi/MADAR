@@ -1,147 +1,198 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>الدورات | مدار</title>
-    <link rel="stylesheet" href="shared/shared.css" />
-    <link rel="stylesheet" href="css/courses.css" />
-  </head>
-  <body>
-    <!-- Header (You will copy this from index.html in a later task) -->
-    <header class="header-site">
-      <div class="container header-inner">
-        <a href="index.html" class="logo">مدار</a>
-        <nav class="nav-site" aria-label="التنقل الرئيسي">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الدورات</title>
+  <link rel="stylesheet" href="shared/shared.css">
+  <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">م</span>
+        <span class="brand-copy">
+          <span class="brand-name">مدار</span>
+          <span class="brand-tagline">مساحة لتوسيع مهاراتك</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="الدورات">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link is-active" href="courses.html" aria-current="page">الدورات</a>
+        <a class="nav-link" href="course.html">تفاصيل الدورة</a>
+        <a class="nav-link" href="schedule.html">البرنامج</a>
+        <a class="nav-link" href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <p class="section-eyebrow">الدورات</p>
+        <h1 class="section-title">مسار مناسب لكل بداية</h1>
+        <p class="section-subtitle">استكشف ستة مسارات عملية، اقرأ التفاصيل واختر ما يناسب خطوتك القادمة.</p>
+
+        <div class="section-jumps">
+          <a class="btn btn-outline" href="#foundations">الأساسيات</a>
+          <a class="btn btn-outline" href="#practice">التطبيق والمشروعات</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="foundations">
+      <div class="container">
+        <div class="group-head">
+          <h2 class="section-title">أساس قوي</h2>
+          <span class="group-count">3 مسارات</span>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <div class="course-banner">
+              <span class="course-code" dir="ltr">WEB</span>
+              <span class="course-badge">الأكثر طلبًا</span>
+            </div>
+            <h3 class="course-title">أساسيات تطوير الويب</h3>
+            <p class="course-desc">من أول عنصر HTML إلى موقع متكامل بصفحات مترابطة.</p>
+            <div class="course-meta">
+              <span>6 أسابيع</span>
+              <span>12 لقاء</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="course.html">استكشف المسار</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-banner">
+              <span class="course-code" dir="ltr">CSS</span>
+              <span class="course-badge">للمبتدئين</span>
+            </div>
+            <h3 class="course-title">تنسيق واجهات واضحة</h3>
+            <p class="course-desc">تدرّب على الألوان والخطوط والمسافات لبناء تجربة سهلة القراءة.</p>
+            <div class="course-meta">
+              <span>4 أسابيع</span>
+              <span>8 لقاءات</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="contact.html">اسأل عن المسار</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-banner">
+              <span class="course-code" dir="ltr">GRID</span>
+              <span class="course-badge">تطبيق عملي</span>
+            </div>
+            <h3 class="course-title">تخطيطات مرنة للشاشات</h3>
+            <p class="course-desc">رتّب البطاقات والمحاور واختبر المحاذاة على مختلف أحجام الشاشة.</p>
+            <div class="course-meta">
+              <span>3 أسابيع</span>
+              <span>6 لقاءات</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="contact.html">اسأل عن المسار</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="practice">
+      <div class="container">
+        <div class="group-head">
+          <h2 class="section-title">من المعرفة إلى التطبيق</h2>
+          <span class="group-count">3 مسارات</span>
+        </div>
+
+        <div class="courses-grid">
+          <article class="course-card">
+            <div class="course-banner">
+              <span class="course-code" dir="ltr">GIT</span>
+              <span class="course-badge">مهارة أساسية</span>
+            </div>
+            <h3 class="course-title">تنظيم مراحل المشروع</h3>
+            <p class="course-desc">احفظ التعديلات وراجع تقدمك وشارك ملفاتك بطريقة منظمة.</p>
+            <div class="course-meta">
+              <span>أسبوعان</span>
+              <span>4 لقاءات</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="contact.html">اسأل عن المسار</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-banner">
+              <span class="course-code" dir="ltr">UI</span>
+              <span class="course-badge">ورشة تطبيقية</span>
+            </div>
+            <h3 class="course-title">من التصميم إلى الواجهة</h3>
+            <p class="course-desc">حوّل قياسات التصميم إلى مكونات متناسقة وقابلة لإعادة الاستخدام.</p>
+            <div class="course-meta">
+              <span>4 أسابيع</span>
+              <span>8 لقاءات</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="contact.html">اسأل عن المسار</a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-banner">
+              <span class="course-code" dir="ltr">BUILD</span>
+              <span class="course-badge">تحدّي نهائي</span>
+            </div>
+            <h3 class="course-title">مشروعك الأول للنشر</h3>
+            <p class="course-desc">اجمع مهاراتك في تجربة متكاملة واختبر التفاصيل قبل مشاركة العمل.</p>
+            <div class="course-meta">
+              <span>3 أسابيع</span>
+              <span>6 لقاءات</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="contact.html">اسأل عن المسار</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="page-cta">
+          <div>
+            <h2>محتار من أين تبدأ؟</h2>
+            <p>اقرأ خطة الدورة الأساسية أو تواصل معنا لمساعدتك.</p>
+          </div>
+          <a class="btn btn-primary" href="contact.html">ساعدني أختار</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h2 class="footer-brand">مدار</h2>
+          <p>نتعلّم بخطوات واضحة، ونحوّل المعرفة إلى صفحات تستطيع مشاركتها.</p>
+          <p class="footer-note">أكاديمية افتراضية لأغراض التدريب.</p>
+        </div>
+        <div class="footer-col">
+          <h3>اكتشف</h3>
           <ul>
-            <li><a href="index.html">الرئيسية</a></li>
-            <li><a href="courses.html" aria-current="page">الدورات</a></li>
-            <li><a href="course.html">تفاصيل الدورة</a></li>
-            <li><a href="schedule.html">البرنامج</a></li>
-            <li><a href="contact.html">التواصل</a></li>
+            <li><a href="courses.html">كل الدورات</a></li>
+            <li><a href="schedule.html">برنامج اللقاءات</a></li>
+            <li><a href="course.html">خطة التعلّم</a></li>
           </ul>
-        </nav> 
-      </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="section">
-      <div class="container">
-        <div class="heading-section">
-          <h1>جميع الدورات</h1>
-          <p>اختر المسار الذي يناسبك.</p>
         </div>
-
-        <div
-          class="section-nav"
-          style="margin-bottom: 32px; display: flex; gap: 16px"
-        >
-          <a href="#foundations" class="btn secondary-btn">أساس قوي</a>
-          <a href="#practice" class="btn secondary-btn"
-            >من المعرفة إلى التطبيق</a
-          >
+        <div class="footer-col">
+          <h3>روابط مفيدة</h3>
+          <ul>
+            <li><a href="pdf.guide/assets/guide.pdf" download>تحميل دليل الدورة</a></li>
+            <li><a href="contact.html">الأسئلة المتكررة</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
         </div>
-
-        <!-- Section 1: Foundations -->
-        <section id="foundations" class="mt-48">
-          <h2 class="heading-section" style="text-align: right">أساس قوي</h2>
-          <div class="courses-grid">
-            <!-- Card 1: WEB -->
-            <div class="card">
-              <span class="badge">WEB</span>
-              <h3>أساسيات تطوير الويب</h3>
-              <p class="muted-text">
-                تعلم بناء صفحات الويب باستخدام HTML و CSS من الصفر.
-              </p>
-              <p class="muted-text">المدة: 4 أسابيع | 12 درساً</p>
-              <a href="course.html" class="btn primary-btn mt-auto">التفاصيل</a>
-            </div>
-
-            <!-- Card 2: CSS -->
-            <div class="card">
-              <span class="badge">CSS</span>
-              <h3>تنسيق واجهات واضحة</h3>
-              <p class="muted-text">
-                احترف تنسيق الصفحات وتصميم واجهات مستخدم جذابة.
-              </p>
-              <p class="muted-text">المدة: 3 أسابيع | 10 دروس</p>
-              <a href="contact.html" class="btn secondary-btn mt-auto"
-                >اسأل عن المسار</a
-              >
-            </div>
-
-            <!-- Card 3: GRID -->
-            <div class="card">
-              <span class="badge">GRID</span>
-              <h3>تخطيطات مرنة للشاشات</h3>
-              <p class="muted-text">
-                تعلم بناء شبكات مرنة ومتوافقة مع جميع أحجام الشاشات.
-              </p>
-              <p class="muted-text">المدة: أسبوعان | 8 دروس</p>
-              <a href="contact.html" class="btn secondary-btn mt-auto"
-                >اسأل عن المسار</a
-              >
-            </div>
-          </div>
-        </section>
-
-        <!-- Section 2: Practice -->
-        <section id="practice" class="mt-48">
-          <h2 class="heading-section" style="text-align: right">
-            من المعرفة إلى التطبيق
-          </h2>
-          <div class="courses-grid">
-            <!-- Card 4: GIT -->
-            <div class="card">
-              <span class="badge">GIT</span>
-              <h3>إدارة الإصدارات</h3>
-              <p class="muted-text">
-                تعلم كيفية استخدام Git و GitHub لحفظ وتتبع تطور مشاريعك.
-              </p>
-              <p class="muted-text">المدة: أسبوعان | 6 دروس</p>
-              <a href="contact.html" class="btn secondary-btn mt-auto"
-                >اسأل عن المسار</a
-              >
-            </div>
-
-            <!-- Card 5: UI -->
-            <div class="card">
-              <span class="badge">UI</span>
-              <h3>تصميم واجهات المستخدم</h3>
-              <p class="muted-text">
-                مبادئ تصميم الـ UI/UX وكيفية تحسين تجربة المستخدم.
-              </p>
-              <p class="muted-text">المدة: 4 أسابيع | 12 درساً</p>
-              <a href="contact.html" class="btn secondary-btn mt-auto"
-                >اسأل عن المسار</a
-              >
-            </div>
-
-            <!-- Card 6: BUILD -->
-            <div class="card">
-              <span class="badge">BUILD</span>
-              <h3>بناء المشاريع</h3>
-              <p class="muted-text">
-                تطبيق عملي لبناء موقع كامل من الصفر حتى النشر.
-              </p>
-              <p class="muted-text">المدة: 5 أسابيع | 15 درساً</p>
-              <a href="contact.html" class="btn secondary-btn mt-auto"
-                >اسأل عن المسار</a
-              >
-            </div>
-          </div>
-        </section>
       </div>
-    </main>
-
-    <!-- Help Link -->
-    <a href="contact.html" class="help-link" aria-label="طلب المساعدة">?</a>
-
-    <!-- Footer (You will copy this from index.html in a later task) -->
-    <footer class="footer-site">
-      <div class="container">
-        <p>&copy; 2024 أكاديمية مدار - جميع الحقوق محفوظة.</p>
+      <div class="footer-bottom">
+        <span>مدار | مشروع نهائي HTML &amp; CSS</span>
+        <span>من الفكرة إلى صفحة متكاملة</span>
       </div>
-    </footer>
-  </body>
+    </div>
+  </footer>
+
+  <a class="help-fab" href="contact.html" aria-label="تواصل معنا">؟</a>
+</body>
 </html>

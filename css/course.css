@@ -1,78 +1,177 @@
+/* Course Details Page (matches state-summary-sticky.png) */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  margin-bottom: 1.25rem;
+}
+
+.breadcrumb a {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
 .course-layout {
   display: grid;
-  grid-template-columns: 1fr 320px; /* Main content takes remaining space, sidebar is exactly 320px */
+  grid-template-columns: 1fr;
   gap: 32px;
-  align-items: start; /* Prevents the sidebar from stretching to match the height of the main content */
+  align-items: start;
 }
 
-.course-sidebar .card {
-  position: sticky;
-  top: 24px; /* Sticks 24px from the top of the screen when you scroll */
-  padding: 24px;
-}
-
-/* Responsive: Stack them on tablet and mobile */
-@media (max-width: 1023px) {
-  .course-layout {
-    grid-template-columns: 1fr; /* 1 column */
-  }
-
-  .course-sidebar {
-    order: -1; /* Moves the sidebar ABOVE the main content on mobile */
-    margin-bottom: 32px;
-  }
-}
-
-/* TASK-020: Learning Plan (Syllabus) */
-.lesson-list {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.lesson-item {
-  display: flex;
-  align-items: flex-start;
-  gap: 16px;
-  background-color: var(--color-surface);
-  padding: 24px;
+/* Below 1024px summary appears before main content and flows normally */
+.summary-card {
+  order: -1;
+  background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
 }
 
-.lesson-item strong {
+.summary-pill {
+  display: inline-block;
+  background: #FEF3C7;
+  color: #92400E;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.85rem;
+}
+
+.summary-price {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-dark);
+}
+
+.summary-price strong {
+  font-size: 2.25rem;
+  margin-inline-end: 0.25rem;
+}
+
+.summary-note {
+  margin: 0.15rem 0 1.2rem;
+  font-size: 0.82rem;
+  color: var(--color-muted);
+}
+
+.summary-list {
+  margin: 0 0 1.25rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.summary-row {
   display: flex;
   align-items: center;
-  justify-content: center;
-  background-color: var(--color-bg-light);
-  color: var(--color-primary);
-  width: 40px;
-  height: 40px;
-  border-radius: 50%; /* Makes it a perfect circle */
-  flex-shrink: 0; /* Prevents the circle from shrinking if the text is long */
-  font-size: 18px;
+  justify-content: space-between;
+  font-size: 0.9rem;
 }
 
-.lesson-item h4 {
-  margin-bottom: 4px;
+.summary-row dt {
+  color: var(--color-muted);
 }
 
-.lesson-item p {
+.summary-row dd {
   margin: 0;
+  font-weight: 700;
 }
 
-/* TASK-021: Iframe Styling */
-.preview-frame {
+.summary-actions {
+  display: grid;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.summary-jump {
+  display: inline-block;
   width: 100%;
-  height: 400px;
+  text-align: center;
+  color: var(--color-primary);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.syllabus-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  margin-top: 16px;
+  overflow: hidden;
 }
 
-/* Sidebar List Cleanup */
-.course-summary-list {
-  list-style: none;
-  padding: 0;
-  line-height: 2;
+.syllabus-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+  padding: 1.05rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.syllabus-row:last-child {
+  border-bottom: 0;
+}
+
+.syllabus-num {
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.syllabus-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.syllabus-desc {
+  grid-column: 2;
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--color-muted);
+}
+
+.preview-box {
+  margin-top: 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.preview-iframe {
+  width: 100%;
+  height: 360px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  margin-top: 1rem;
+}
+
+.resources-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+@media (min-width: 1024px) {
+  .course-layout {
+    grid-template-columns: minmax(0, 1fr) 320px;
+  }
+
+  .summary-card {
+    order: 0;
+    position: sticky;
+    top: 5.5rem;
+  }
 }

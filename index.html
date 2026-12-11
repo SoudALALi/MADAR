@@ -1,80 +1,234 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>الرئيسية | مدار</title>
-    <link rel="stylesheet" href="shared/shared.css" />
-    <link rel="stylesheet" href="css/index.css" />
-  </head>
-  <body>
-    <header class="header-site">
-      <div class="container header-inner">
-        <a href="index.html" class="logo">مدار</a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرئيسية</title>
+  <link rel="stylesheet" href="shared/shared.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">م</span>
+        <span class="brand-copy">
+          <span class="brand-name">مدار</span>
+          <span class="brand-tagline">مساحة لتوسيع مهاراتك</span>
+        </span>
+      </a>
 
-        <nav class="nav-site" aria-label="التنقل الرئيسي">
-          <ul>
-            <li><a href="index.html" aria-current="page">الرئيسية</a></li>
-            <li><a href="courses.html">الدورات</a></li>
-            <li><a href="course.html">تفاصيل الدورة</a></li>
-            <li><a href="schedule.html">البرنامج</a></li>
-            <li><a href="contact.html">التواصل</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    <main>
-      <section class="hero-section section">
-        <div class="container">
-          <div class="grid-3">
-            <div class="card">
-              <span class="badge">WEB</span>
-              <h3>أساسيات تطوير الويب</h3>
-              <p class="muted-text">تعلم HTML و CSS من الصفر.</p>
-            </div>
-            <!-- Repeat the card 2 more times with different text -->
+      <nav class="site-nav" aria-label="الرئيسية">
+        <a class="nav-link is-active" href="index.html" aria-current="page">الرئيسية</a>
+        <a class="nav-link" href="courses.html">الدورات</a>
+        <a class="nav-link" href="course.html">تفاصيل الدورة</a>
+        <a class="nav-link" href="schedule.html">البرنامج</a>
+        <a class="nav-link" href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="pill-badge">تعلّم عملي، خطوة بخطوة</span>
+          <h1 class="hero-title">
+            مساحة جديدة
+            <br>
+            لمهاراتك القادمة.
+          </h1>
+          <p class="hero-lead">
+            في مدار، تبدأ بفكرة صغيرة وتصل إلى مشروع تفخر به. اختر مسارك،
+            جرّب، وشارك ما تتعلّمه.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="courses.html">اكتشف الدورات</a>
+            <a class="btn btn-outline" href="schedule.html">شاهد البرنامج</a>
           </div>
-          <section class="skills-section section">
-            <div class="container">
-              <div class="heading-section">
-                <h2>المهارات التي ستكتسبها</h2>
-              </div>
-              <div class="skills-grid">
-                <div class="skill-item">HTML</div>
-                <div class="skill-item">CSS</div>
-                <div class="skill-item">Flexbox</div>
-                <div class="skill-item">Grid</div>
-                <div class="skill-item">Responsive</div>
-                <div class="skill-item">UI/UX</div>
-              </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value" dir="ltr">06</span>
+              <span class="stat-label">مسارات عملية</span>
             </div>
-          </section>
-          <div class="hero-content">
-            <span class="badge">أكاديمية مدار</span>
-            <h1>ابنِ مهاراتك الرقمية مع مدار</h1>
-            <p class="muted-text">
-              انطلق في رحلتك لتعلم تطوير الويب وتصميم الواجهات مع أفضل الخبراء.
-            </p>
-            <div class="hero-actions">
-              <a href="courses.html" class="btn primary-btn">اكتشف الدورات</a>
-              <a href="schedule.html" class="btn secondary-btn"
-                >شاهد البرنامج</a
-              >
+            <div class="stat-item">
+              <span class="stat-value" dir="ltr">100%</span>
+              <span class="stat-label">تعلّم بالتطبيق</span>
             </div>
           </div>
-          <div class="hero-image">
-            <!-- Placeholder for illustration -->
-          </div>
-          <section class="promo-section section">
-            <div class="container">
-              <div class="promo-card">
-                <h2>هل أنت مستعد لبدء رحلتك؟</h2>
-                <p>تعلم أحدث التقنيات وابنِ مستقبلك.</p>
-              </div>
-            </div>
-          </section>
         </div>
-      </section>
-    </main>
-  </body>
+
+        <aside class="sandbox-card" aria-label="مساحة للتجربة">
+          <span class="floating-badge">مساحة للتجربة</span>
+
+          <div class="sandbox-top">
+            <span class="sandbox-eyebrow">رحلتك في مدار</span>
+            <span class="sandbox-step" dir="ltr">01 / 03</span>
+          </div>
+
+          <div class="sandbox-tabs" role="radiogroup" aria-label="HTML CSS GIT">
+            <input class="sr-only skill-radio" type="radio" name="skill-tab" id="skill-html" checked>
+            <label class="sandbox-tab" for="skill-html">HTML</label>
+            <input class="sr-only skill-radio" type="radio" name="skill-tab" id="skill-css">
+            <label class="sandbox-tab" for="skill-css">CSS</label>
+            <input class="sr-only skill-radio" type="radio" name="skill-tab" id="skill-git">
+            <label class="sandbox-tab" for="skill-git">GIT</label>
+          </div>
+
+          <h2 class="sandbox-heading">ابنِ شيئًا يشبهك.</h2>
+          <p class="sandbox-subtext">فكرة واضحة، تخطيط مرن، وتفاصيل تصنع الفرق.</p>
+
+          <div class="sandbox-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div>
+              <p class="status-title">خطوتك الأولى جاهزة</p>
+              <p class="status-note">اختر المسار وابدأ التطبيق</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <a class="help-fab" href="contact.html" aria-label="تواصل معنا">؟</a>
+    </section>
+
+    <section class="section" id="tracks">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">ابدأ من هنا</p>
+            <h2 class="section-title">مسارات تصنع فرقًا</h2>
+            <p class="section-subtitle">محتوى واضح ومشروعات صغيرة في كل خطوة.</p>
+          </div>
+          <a class="section-link" href="courses.html">عرض جميع الدورات ←</a>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="track-card">
+            <div class="track-banner">
+              <span class="track-code" dir="ltr">WEB</span>
+              <span class="track-tag">الأكثر طلبًا</span>
+            </div>
+            <h3 class="track-title">أساسيات تطوير الويب</h3>
+            <p class="track-desc">
+              من أول عنصر HTML إلى موقع متكامل بصفحات مترابطة.
+            </p>
+            <div class="track-meta">
+              <span>6 أسابيع</span>
+              <span>12 لقاء</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="course.html">استكشف المسار</a>
+          </article>
+
+          <article class="track-card">
+            <div class="track-banner">
+              <span class="track-code" dir="ltr">CSS</span>
+              <span class="track-tag">للمبتدئين</span>
+            </div>
+            <h3 class="track-title">تنسيق واجهات واضحة</h3>
+            <p class="track-desc">
+              تدرّب على الألوان والخطوط والمسافات لبناء تجربة سهلة القراءة.
+            </p>
+            <div class="track-meta">
+              <span>4 أسابيع</span>
+              <span>8 لقاءات</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="contact.html">اسأل عن المسار</a>
+          </article>
+
+          <article class="track-card">
+            <div class="track-banner">
+              <span class="track-code" dir="ltr">GRID</span>
+              <span class="track-tag">تطبيق عملي</span>
+            </div>
+            <h3 class="track-title">تخطيطات مرنة للشاشات</h3>
+            <p class="track-desc">
+              رتّب البطاقات والمحاور واختبر المحاذاة على مختلف أحجام الشاشة.
+            </p>
+            <div class="track-meta">
+              <span>3 أسابيع</span>
+              <span>6 لقاءات</span>
+            </div>
+            <a class="btn btn-outline btn-block" href="contact.html">اسأل عن المسار</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="container">
+        <p class="section-eyebrow">مساحة المعرفة</p>
+        <h2 class="section-title">أدوات ترافق رحلتك</h2>
+        <p class="section-subtitle">مهارات مترابطة، يجمعها التطبيق.</p>
+
+        <div class="tools-panel">
+          <div class="tools-grid" role="radiogroup" aria-label="HTML CSS Flexbox Grid Git DevTools">
+            <input class="sr-only tool-radio" type="radio" name="tool-tab" id="tool-html">
+            <label class="tool-chip" for="tool-html">HTML</label>
+            <input class="sr-only tool-radio" type="radio" name="tool-tab" id="tool-css">
+            <label class="tool-chip" for="tool-css">CSS</label>
+            <input class="sr-only tool-radio" type="radio" name="tool-tab" id="tool-flexbox">
+            <label class="tool-chip" for="tool-flexbox">Flexbox</label>
+            <input class="sr-only tool-radio" type="radio" name="tool-tab" id="tool-grid">
+            <label class="tool-chip" for="tool-grid">Grid</label>
+            <input class="sr-only tool-radio" type="radio" name="tool-tab" id="tool-git">
+            <label class="tool-chip" for="tool-git">Git</label>
+            <input class="sr-only tool-radio" type="radio" name="tool-tab" id="tool-devtools" checked>
+            <label class="tool-chip" for="tool-devtools">DevTools</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2 class="cta-title">ابدأ بخطوة واضحة</h2>
+            <p class="cta-text">تعرّف على أساسيات تطوير الويب وخطة اللقاءات.</p>
+          </div>
+          <a class="btn btn-primary" href="course.html">تفاصيل الدورة</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h2 class="footer-brand">مدار</h2>
+          <p>
+            نتعلّم بخطوات واضحة، ونحوّل المعرفة إلى صفحات تستطيع مشاركتها.
+          </p>
+          <p class="footer-note">أكاديمية افتراضية لأغراض التدريب.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>اكتشف</h3>
+          <ul>
+            <li><a href="courses.html">كل الدورات</a></li>
+            <li><a href="schedule.html">برنامج اللقاءات</a></li>
+            <li><a href="course.html">خطة التعلّم</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>روابط مفيدة</h3>
+          <ul>
+            <li><a href="pdf.guide/assets/guide.pdf" download>تحميل دليل الدورة</a></li>
+            <li><a href="contact.html">الأسئلة المتكررة</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>مدار | مشروع نهائي HTML &amp; CSS</span>
+        <span>من الفكرة إلى صفحة متكاملة</span>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

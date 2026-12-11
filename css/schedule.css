@@ -1,5 +1,3 @@
-/* schedule.css — schedule page-specific overrides. Loaded AFTER css.shared.css */
-
 /* Schedule Page (matches schedule-tablet, schedule-mobile, state-agenda-scrolled, state-table-scrolled) */
 .sessions-scroll {
   max-height: 330px;
