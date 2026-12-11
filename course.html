@@ -1,58 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>تفاصيل الدورة | مدار</title>
-  <link rel="stylesheet" href="css.shared/css.shared.css">
-  <link rel="stylesheet" href="css/course.css">
-</head>
-<body>
-
-  <!-- Header -->
-  <header class="header-site">
-    <div class="container header-inner">
-      <a href="index.html" class="logo">مدار</a>
-      <nav class="nav-site" aria-label="التنقل الرئيسي">
-        <ul>
-          <li><a href="index.html">الرئيسية</a></li>
-          <li><a href="courses.html">الدورات</a></li>
-          <li><a href="course.html" aria-current="page">تفاصيل الدورة</a></li>
-          <li><a href="schedule.html">البرنامج</a></li>
-          <li><a href="contact.html">التواصل</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Main Content -->
-  <main class="section">
-    <div class="container">
-      
-      <nav class="breadcrumb" aria-label="مسار التصفح">
-        <a href="index.html">الرئيسية</a> / 
-        <a href="courses.html">الدورات</a> / 
-        <span>تفاصيل الدورة</span>
-      </nav>
-
-      <div class="course-header mt-16">
-        <span class="badge">WEB</span>
-        <h1 class="mt-16">أساسيات تطوير الويب</h1>
-        <p class="muted-text mt-8">تعلم بناء صفحات الويب باستخدام HTML و CSS من الصفر.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تفاصيل الدورة | مدار</title>
+    <link rel="stylesheet" href="css.shared/css.shared.css" />
+    <link rel="stylesheet" href="css/course.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header-site">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">مدار</a>
+        <nav class="nav-site" aria-label="التنقل الرئيسي">
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="courses.html">الدورات</a></li>
+            <li><a href="course.html" aria-current="page">تفاصيل الدورة</a></li>
+            <li><a href="schedule.html">البرنامج</a></li>
+            <li><a href="contact.html">التواصل</a></li>
+          </ul>
+        </nav>
       </div>
+    </header>
 
-    </div>
-  </main>
+    <!-- Main Content -->
+    <main class="section">
+      <div class="container">
+        <!-- Breadcrumb & Title (From TASK-018) -->
+        <nav class="breadcrumb" aria-label="مسار التصفح">
+          <a href="index.html">الرئيسية</a> /
+          <a href="courses.html">الدورات</a> /
+          <span>تفاصيل الدورة</span>
+        </nav>
 
-  <!-- Help Link -->
-  <a href="contact.html" class="help-link" aria-label="طلب المساعدة">?</a>
+        <div class="course-header mt-16">
+          <span class="badge">WEB</span>
+          <h1 class="mt-16">أساسيات تطوير الويب</h1>
+          <p class="muted-text mt-8">
+            تعلم بناء صفحات الويب باستخدام HTML و CSS من الصفر.
+          </p>
+        </div>
 
-  <!-- Footer -->
-  <footer class="footer-site">
-    <div class="container">
-      <p>&copy; 2024 أكاديمية مدار - جميع الحقوق محفوظة.</p>
-    </div>
-  </footer>
+        <div class="course-layout mt-32">
+          <!-- Main Content Column -->
+          <div class="course-main">
+            <h2>عن هذه الدورة</h2>
+            <p class="mt-16">
+              في هذه الدورة، ستتعلم كيفية بناء صفحات ويب متكاملة من الصفر
+              باستخدام HTML5 و CSS3. سنغطي الهيكل الدلالي، التصميم المتجاوب،
+              واستخدام Flexbox و Grid لإنشاء تخطيطات احترافية.
+            </p>
+            <p class="mt-16">
+              الدورة عملية بالكامل وتتضمن مشاريع حقيقية ستضيفها إلى معرض أعمالك.
+            </p>
+          </div>
 
-</body>
+          <!-- Sidebar Column -->
+          <aside class="course-sidebar">
+            <div class="card">
+              <h3>ملخص الدورة</h3>
+              <ul
+                class="mt-16"
+                style="list-style: none; padding: 0; line-height: 2"
+              >
+                <li><strong>المدة:</strong> 4 أسابيع</li>
+                <li><strong>الدروس:</strong> 12 درساً</li>
+                <li><strong>المستوى:</strong> مبتدئ</li>
+              </ul>
+
+              <a
+                href="contact.html"
+                class="btn primary-btn mt-24"
+                style="width: 100%"
+                >اشترك الآن</a
+              >
+              <a
+                href="pdf.guide/assets/guide.pdf"
+                download
+                class="btn secondary-btn mt-16"
+                style="width: 100%"
+                >تحميل الدليل</a
+              >
+              <a
+                href="schedule.html#week-1"
+                class="btn secondary-btn mt-16"
+                style="width: 100%"
+                >عرض البرنامج</a
+              >
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- Help Link -->
+    <a href="contact.html" class="help-link" aria-label="طلب المساعدة">?</a>
+
+    <!-- Footer -->
+    <footer class="footer-site">
+      <div class="container">
+        <p>&copy; 2024 أكاديمية مدار - جميع الحقوق محفوظة.</p>
+      </div>
+    </footer>
+  </body>
 </html>

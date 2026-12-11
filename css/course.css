@@ -1,2 +1,27 @@
- /* course.css — course details page-specific overrides. Loaded AFTER css.shared.css */
+/* course.css — course details page-specific overrides. Loaded AFTER css.shared.css */
 
+/* TASK-019: Course Layout */
+.course-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px; /* Main content takes remaining space, sidebar is exactly 320px */
+  gap: 32px;
+  align-items: start; /* Prevents the sidebar from stretching to match the height of the main content */
+}
+
+.course-sidebar .card {
+  position: sticky;
+  top: 24px; /* Sticks 24px from the top of the screen when you scroll */
+  padding: 24px;
+}
+
+/* Responsive: Stack them on tablet and mobile */
+@media (max-width: 1023px) {
+  .course-layout {
+    grid-template-columns: 1fr; /* 1 column */
+  }
+
+  .course-sidebar {
+    order: -1; /* Moves the sidebar ABOVE the main content on mobile */
+    margin-bottom: 32px;
+  }
+}
